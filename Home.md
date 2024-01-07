@@ -27,8 +27,8 @@
   - OpenJpeg: https://github.com/uclouvain/openjpeg/releases/
   - tar32/64: https://www.madobe.net/archiver/lib/tar32.html#download
 
-- ''Binary Code'': [[OARConvWin-1.2.1.zip>https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.2.1.zip]]
-  - Extract OARConvWin-X.Y.Z.zip, and double click the ''OARConvWin-X.Y.Z.exe''
+- **Binary Code**: [[OARConvWin-1.2.1.zip>https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.2.1.zip]]
+  - Extract OARConvWin-X.Y.Z.zip, and double click the **OARConvWin-X.Y.Z.exe**
 
 
 
