@@ -4,7 +4,7 @@
 - This software was developed by [Fumi Iseki](https://polaris.star-dust.jp/pukiwiki/?Fumi.Hax), [**Austin Tate**](http://www.aiai.ed.ac.uk/~bat/]), Daichi Mizumaki and Kohe Suzuki
   - Blog of introductions by Austin: http://blog.inf.ed.ac.uk/atate/2015/10/24/opensim-oar-convert-to-unity-scene-with-windows-interface/
 - Latest Version is v1.2.1 (at 2023/12/30). 
-  - v1.2.1 is based on oarconv-1.5.0
+  - v1.2.1 is based on oarconv-1.4.6
 - Please see also [[OARConverter]] and [OAR Converter Demo Video (on Linux)](https://www.youtube.com/watch?v=LUhqNJHLCuM&feature=youtu.be)
 
 <img src="https://github.com/fumihax/oarconv/assets/95947474/b5779945-fa2c-48e6-a7eb-2db346d2b670" width="25%" >
