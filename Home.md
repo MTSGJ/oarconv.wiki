@@ -1,10 +1,19 @@
 # OARConvWin
-
+## Overview
 - [OARConverter](https://polaris.star-dust.jp/pukiwiki/?OARConverter) with Windows UI
 - This software was developed by [Fumi Iseki](https://polaris.star-dust.jp/pukiwiki/?Fumi.Hax), [**Austin Tate**](http://www.aiai.ed.ac.uk/~bat/]), Daichi Mizumaki and Kohe Suzuki
   - Blog of introductions by Austin: http://blog.inf.ed.ac.uk/atate/2015/10/24/opensim-oar-convert-to-unity-scene-with-windows-interface/
-- Latest Version is v1.2.1 (at 2023/12/30). 
-  - v1.2.1 is based on oarconv-1.4.6
+
+## Version
+#### Latest Version is v1.5.0 (at 2024/1/27). 
+- Less Texture version.
+- for Unity 2022/2023
+- v1.5.0 is based on oarconv-1.5.0 (match to version of oarconv)
+#### v1.2.1 (at 2023/12/30).
+- v1.2.1 is based on oarconv-1.4.6
+- for Unity 2022
+
+## Demo
 - Please see also [[OARConverter]] and [OAR Converter Demo Video (on Linux)](https://www.youtube.com/watch?v=LUhqNJHLCuM&feature=youtu.be)
 
 <img src="https://github.com/fumihax/oarconv/assets/95947474/b5779945-fa2c-48e6-a7eb-2db346d2b670" width="25%" >
@@ -15,24 +24,19 @@
   - https://github.com/JunkBox-Library/JunkBox_Libpp/releases/tag/v1.9.0
   - https://github.com/JunkBox-Library/JunkBox_Win_Lib/releases/tag/v1.4.3
   - https://github.com/fumihax/oarconv/releases/tag/v1.4.5  (within Windows code)
-
 - Source Code for Devel 
   - git clone https://github.com/JunkBox-Library/JunkBox_Libpp.git JunkBox_Lib++
   - git clone https://github.com/JunkBox-Library/JunkBox_Win_Lib.git
   - git clone https://github.com/fumihax/oarconv.git   (within Windows code)
-
 - External Library
   - zlib: https://www.zlib.net/
   - libjpeg: https://www.ijg.org/files
   - OpenJpeg: https://github.com/uclouvain/openjpeg/releases/
   - tar32/64: https://www.madobe.net/archiver/lib/tar32.html#download
-
 - **Binary Code**: 
   - [OARConvWin-1.5.0.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.5.0.zip)
   - [OARConvWin-1.2.1.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.2.1.zip)
   - Extract OARConvWin-X.Y.Z.zip, and double click the **OARConvWin-X.Y.Z.exe**
-
-
 
 ## Manual
 - [User's Manual](https://polaris.star-dust.jp/pukiwiki/?OARConvWin/User%27s+Manual) 
