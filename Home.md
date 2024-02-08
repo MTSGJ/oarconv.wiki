@@ -35,7 +35,7 @@
 ## Manual
 - [User's Manual](https://polaris.star-dust.jp/pukiwiki/?OARConvWin/User%27s+Manual) 
 
-## Address of thanks.
+## Addresses of thanks.
 - This software uses the source code and resource of OpenSim in part. see also http://opensimulator.org/
 - This software uses the source code of OpenMetaverse in part. see also  https://github.com/openmetaversefoundation
 - This software uses OpenJpeg command and library. see also http://www.openjpeg.org/
