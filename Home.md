@@ -4,7 +4,7 @@
 - This software was developed by [Fumi Iseki](https://polaris.star-dust.jp/pukiwiki/?Fumi.Hax), [**Austin Tate**](http://www.aiai.ed.ac.uk/~bat/]), Daichi Mizumaki and Kohe Suzuki
   - Blog of introductions by Austin: http://blog.inf.ed.ac.uk/atate/2015/10/24/opensim-oar-convert-to-unity-scene-with-windows-interface/
 
-- Please see also [OARConverter](https://polaris.star-dust.jp/pukiwiki/?OARConverter)  
+- Please see also [OARConverter (star-dust.jp wiki)](https://polaris.star-dust.jp/pukiwiki/?OARConverter)  
 ## Version
 #### Latest Version is v1.5.0 (at 2024/1/27). 
 - Less Texture version.
