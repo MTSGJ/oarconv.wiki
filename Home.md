@@ -37,6 +37,7 @@
   - [OARConvWin-1.5.0.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.5.0.zip)
   - [OARConvWin-1.2.1.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.2.1.zip)
   - Extract OARConvWin-X.Y.Z.zip, and double click the **OARConvWin-X.Y.Z.exe**
+    - need DX9 Runtime: [directx_Jun2010_redist.exe](https://download.microsoft.com/download/8/4/A/84A35BF1-DAFE-4AE8-82AF-AD2AE20B6B14/directx_Jun2010_redist.exe)
 
 ## Manual
 - [User's Manual](https://polaris.star-dust.jp/pukiwiki/?OARConvWin/User%27s+Manual) 
