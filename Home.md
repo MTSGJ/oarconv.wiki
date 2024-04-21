@@ -14,7 +14,7 @@
 - for Unity 2022
 
 ## Demo
-- Please see also [[OARConverter]] and [OAR Converter Demo Video (on Linux)](https://www.youtube.com/watch?v=LUhqNJHLCuM&feature=youtu.be)
+- Please see also [OARConverter](https://polaris.star-dust.jp/pukiwiki/?OARConverter) and [OAR Converter Demo Video (on Linux)](https://www.youtube.com/watch?v=LUhqNJHLCuM&feature=youtu.be)
 
 <img src="https://github.com/fumihax/oarconv/assets/95947474/b5779945-fa2c-48e6-a7eb-2db346d2b670" width="25%" >
 
