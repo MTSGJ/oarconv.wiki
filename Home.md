@@ -6,13 +6,16 @@
 
 - Please see also [OARConverter (star-dust.jp wiki)](https://polaris.star-dust.jp/pukiwiki/?OARConverter)  
 ## Version
-#### Latest Version is v1.5.0 (at 2024/1/27). 
+#### v1.7.x
+- support joint date of DAE for Unity
+- [OARConvWin-1.7.2.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.7.2.zip)
+#### v1.6.0
+- output Wavefront OBJ file for UE5 / Unity
+- [OARConvWin-1.6.0.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.6.0.zip)
+#### v1.5.0
 - Less Texture version.
-- for Unity 2022/2023
 - v1.5.0 is based on oarconv-1.5.0 (match to version of oarconv)
-#### v1.2.1 (at 2023/12/30).
-- v1.2.1 is based on oarconv-1.4.6
-- for Unity 2022
+- [OARConvWin-1.5.0.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.5.0.zip)
 
 ## Demo
 - Please see also [OAR Converter Demo Video (on Linux)](https://www.youtube.com/watch?v=LUhqNJHLCuM&feature=youtu.be)
@@ -22,19 +25,17 @@
 
 ## Download
 - Source Code 
-  - https://github.com/JunkBox-Library/JunkBox_Libpp/releases/tag/v1.9.0
-  - https://github.com/JunkBox-Library/JunkBox_Win_Lib/releases/tag/v1.4.3
-  - https://github.com/fumihax/oarconv/releases/tag/v1.4.5  (within Windows code)
-- Source Code for Devel 
-  - git clone https://github.com/JunkBox-Library/JunkBox_Libpp.git JunkBox_Lib++
-  - git clone https://github.com/JunkBox-Library/JunkBox_Win_Lib.git
-  - git clone https://github.com/fumihax/oarconv.git   (within Windows code)
+  - https://github.com/JunkBox-Library/JunkBox_Libpp
+  - https://github.com/JunkBox-Library/JunkBox_Win_Lib
+  - https://github.com/MTSGJ/oarconv
 - External Library
   - zlib: https://www.zlib.net/
   - libjpeg: https://www.ijg.org/files
   - OpenJpeg: https://github.com/uclouvain/openjpeg/releases/
   - tar32/64: https://www.madobe.net/archiver/lib/tar32.html#download
 - **Binary Code**: 
+  - [OARConvWin-1.7.2.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.7.2.zip)
+  - [OARConvWin-1.6.0.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.6.0.zip)
   - [OARConvWin-1.5.0.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.5.0.zip)
   - [OARConvWin-1.2.1.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.2.1.zip)
   - Extract OARConvWin-X.Y.Z.zip, and double click the **OARConvWin-X.Y.Z.exe**
