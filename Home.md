@@ -8,7 +8,7 @@
 ## Version
 #### v1.7.x
 - support joint date of DAE for Unity
-- [OARConvWin-1.7.2.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.7.2.zip)
+- [OARConvWin-1.7.3.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.7.3.zip)
 #### v1.6.0
 - output Wavefront OBJ file for UE5 / Unity
 - [OARConvWin-1.6.0.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.6.0.zip)
