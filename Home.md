@@ -27,7 +27,7 @@
 - http://blackjack.nsl.tuis.ac.jp/unity/Marineville/ with ILTan (Data from [Austin Tate](http://www.aiai.ed.ac.uk/~bat/) )
 - http://blackjack.nsl.tuis.ac.jp/unity/OpenVCE/ with Naka-Chan (Data from [Austin Tate](http://www.aiai.ed.ac.uk/~bat/) )
 #### Youtube
-- https://youtu.be/AOnfXmVD5uM (v1.6.0)
+- https://youtu.be/AOnfXmVD5uM (v1.6.0 for UE)
 - https://youtu.be/LUhqNJHLCuM (v1.2.0)
 - https://youtu.be/eOd5Vsb85q4 (v1.0.0)
 #### Videos at BlackJack
