@@ -18,7 +18,22 @@
 - [OARConvWin-1.5.0.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.5.0.zip)
 
 ## Demo
-- Please see also [OAR Converter Demo Video (on Linux)](https://www.youtube.com/watch?v=LUhqNJHLCuM&feature=youtu.be)
+## Demo
+#### WebGL
+- http://blackjack.nsl.tuis.ac.jp/unity/TUIS_NM/  TUIS with Unity Chan
+- http://blackjack.nsl.tuis.ac.jp/unity/TUIS_HW/  with Halloween Unity Chan
+- http://blackjack.nsl.tuis.ac.jp/unity/TUIS_SD/ with SD Unity Chan
+- http://blackjack.nsl.tuis.ac.jp/unity/TUIS_TWIN/ with Unity Chan and SD Unity Chan
+- http://blackjack.nsl.tuis.ac.jp/unity/Marineville/ with ILTan (Data from [Austin Tate](http://www.aiai.ed.ac.uk/~bat/) )
+- http://blackjack.nsl.tuis.ac.jp/unity/OpenVCE/ with Naka-Chan (Data from [Austin Tate](http://www.aiai.ed.ac.uk/~bat/) )
+#### Youtube
+- https://youtu.be/AOnfXmVD5uM (v1.6.0)
+- https://youtu.be/LUhqNJHLCuM (v1.2.0)
+- https://youtu.be/eOd5Vsb85q4 (v1.0.0)
+#### Videos at BlackJack
+- https://blackjack.nsl.tuis.ac.jp/video/PronamaChan_are_go.mp4 (v1.7.x with Joints)
+- https://blackjack.nsl.tuis.ac.jp/video/OARConvWin1.6.0_UE_Demo.mp4 (v1.6.0 for UE)
+
 
 <img src="https://github.com/fumihax/oarconv/assets/95947474/b5779945-fa2c-48e6-a7eb-2db346d2b670" width="25%" >
 
