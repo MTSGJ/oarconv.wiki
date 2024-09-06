@@ -9,7 +9,7 @@
 - Please see also [OARConverter (star-dust.jp wiki)](https://polaris.star-dust.jp/pukiwiki/?OARConverter)  
 ## Version
 #### v1.8.x
-- support glTF/glb file output
+- support glTF/glb file output for Unity / UE5
 - support PNG image file
 - support UE5 Bug for glTF/glb with skeleton.
 - fixed some bugs
