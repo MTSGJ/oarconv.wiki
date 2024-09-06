@@ -7,7 +7,7 @@
 - Please see also [OARConverter (star-dust.jp wiki)](https://polaris.star-dust.jp/pukiwiki/?OARConverter)  
 ## Version
 #### v1.8.x
-- support glTF/glb>glTF file output
+- support glTF/glb file output
 - support PNG image file
 - support UE5 Bug for glTF/glb with skeleton.
 - fixed some bugs
@@ -74,6 +74,7 @@
 - This software uses OpenJpeg command and library. see also http://www.openjpeg.org/
 - This software uses zlib library. see also http://www.zlib.net/
 - This software uses tar64.dll. see also https://www.madobe.net/archiver/lib/tar32.html
+- This software uses libpng. see also https://daeudaeu.com/libpng/
 - Thank you very much for all contributors!!
 
 
