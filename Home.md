@@ -1,12 +1,12 @@
 # OARConvWin
 ## Overview
-- [OARConverter](https://polaris.star-dust.jp/pukiwiki/?OAR+Converter) with Windows UI
+- [OARConverter](https://polaris.star-dust.jp/pukiwiki/?OARConverter) with Windows UI
 - This software was developed by [Fumi Iseki](https://polaris.star-dust.jp/pukiwiki/?Fumi.Hax), [**Austin Tate**](http://www.aiai.ed.ac.uk/~bat/]), Daichi Mizumaki and Kohe Suzuki
   - Blog of introductions by Austin: 
      - http://blog.inf.ed.ac.uk/atate/2015/10/24/opensim-oar-convert-to-unity-scene-with-windows-interface/
      - https://blog.inf.ed.ac.uk/atate/2024/06/10/oar-converter/
 
-- Please see also [OARConverter (star-dust.jp wiki)](https://polaris.star-dust.jp/pukiwiki/?OARConverter)  
+- Please see also [OARConvWin (star-dust.jp wiki)](https://polaris.star-dust.jp/pukiwiki/?OARConvWIn)  
 ## Version
 #### v1.8.x
 - support glTF/glb file output for Unity / UE5
@@ -26,7 +26,6 @@
 - v1.5.0 is based on oarconv-1.5.0 (match to version of oarconv)
 - [OARConvWin-1.5.0.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.5.0.zip)
 
-## Demo
 ## Demo
 #### WebGL
 - http://blackjack.nsl.tuis.ac.jp/unity/TUIS_NM/  TUIS with Unity Chan
