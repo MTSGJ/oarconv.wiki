@@ -23,7 +23,7 @@
 - [OARConvWin-1.6.0.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.6.0.zip)
 #### v1.5.0
 - Less Texture version.
-- v1.5.0 is based on oarconv-1.5.0 (match to version of oarconv)
+- v1.5.0 is based on oarconv-1.5.0 (match to version of OARConverter)
 - [OARConvWin-1.5.0.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.5.0.zip)
 
 ## Demo
