@@ -6,7 +6,7 @@
      - http://blog.inf.ed.ac.uk/atate/2015/10/24/opensim-oar-convert-to-unity-scene-with-windows-interface/
      - https://blog.inf.ed.ac.uk/atate/2024/06/10/oar-converter/
 
-- Please see also [OARConvWin (star-dust.jp wiki)](https://polaris.star-dust.jp/pukiwiki/?OARConvWin) for more detail.  
+- Please see also [OARConvWin (star-dust.jp wiki)](https://polaris.star-dust.jp/pukiwiki/?OARConvWin) for more details.  
 ## Version
 #### v1.8.x
 - support glTF/glb file output for Unity / UE5
