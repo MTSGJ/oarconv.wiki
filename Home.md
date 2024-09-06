@@ -6,9 +6,16 @@
 
 - Please see also [OARConverter (star-dust.jp wiki)](https://polaris.star-dust.jp/pukiwiki/?OARConverter)  
 ## Version
-#### v1.7.x
+#### v1.8.x
+- support glTF/glb>glTF file output
+- support PNG image file
+- support UE5 Bug for glTF/glb with skeleton.
+- fixed some bugs
+- [OARConvWin-1.8.0.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.8.0.zip)
+
+#### v1.7.12
 - support joint date of DAE for Unity
-- [OARConvWin-1.7.10.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.7.10.zip)
+- [OARConvWin-1.7.12.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.7.12.zip)
 #### v1.6.0
 - output Wavefront OBJ file for UE5 / Unity
 - [OARConvWin-1.6.0.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.6.0.zip)
@@ -48,8 +55,10 @@
   - libjpeg: https://www.ijg.org/files
   - OpenJpeg: https://github.com/uclouvain/openjpeg/releases/
   - tar32/64: https://www.madobe.net/archiver/lib/tar32.html#download
+  - libpng: http://www.libpng.org/pub/png/libpng.html 
 - **Binary Code**: 
-  - [OARConvWin-1.7.10.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.7.10.zip)
+  - [OARConvWin-1.8.0.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.8.0.zip)
+  - [OARConvWin-1.7.12.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.7.12.zip)
   - [OARConvWin-1.6.0.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.6.0.zip)
   - [OARConvWin-1.5.0.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.5.0.zip)
   - [OARConvWin-1.2.1.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.2.1.zip)
