@@ -9,13 +9,14 @@
 - Please see also [OARConvWin (star-dust.jp wiki)](https://polaris.star-dust.jp/pukiwiki/?OARConvWin) for more details.  
 ## Version
 #### v1.8.x
+- implemented a function to expand OAR file for Regions with region names that contain characters that cannot be used as file names (from v1.8.3)
 - add handling of cases where objects with and without joints are mixed
 - GLTFAutoCollider.cs v1.1.1 for Unity
 - support glTF/glb file output for Unity / UE5
 - support PNG image file
 - support UE5 Bug for glTF/glb with skeleton.
 - fixed some bugs
-- [OARConvWin-1.8.2.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.8.2.zip)
+- [OARConvWin-1.8.3.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.8.3.zip)
 
 #### v1.7.12
 - support joint data of DAE for Unity
@@ -60,7 +61,7 @@
   - tar32/64: https://www.madobe.net/archiver/lib/tar32.html#download
   - libpng: http://www.libpng.org/pub/png/libpng.html 
 - **Binary Code**: 
-  - [OARConvWin-1.8.2.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.8.2.zip)
+  - [OARConvWin-1.8.3.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.8.3.zip)
   - [OARConvWin-1.7.12.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.7.12.zip)
   - [OARConvWin-1.6.0.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.6.0.zip)
   - [OARConvWin-1.5.0.zip](https://blackjack.nsl.tuis.ac.jp/Download/Release/OARConvWin-1.5.0.zip)
