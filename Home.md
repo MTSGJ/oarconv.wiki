@@ -1,7 +1,7 @@
 # OARConvWin
 ## Overview
 - [OARConverter](https://polaris.star-dust.jp/pukiwiki/?OARConverter) with Windows UI
-- This software was developed by [Fumi Iseki](https://polaris.star-dust.jp/pukiwiki/?Fumi.Hax), [Austin Tate](https://en.wikipedia.org/wiki/Austin_Tate), Daichi Mizumaki and Kohe Suzuki
+- This software was developed by [Fumi Iseki](https://polaris.star-dust.jp/pukiwiki/?Fumi.Hax), [Austin Tate](https://www.aiai.ed.ac.uk/~bat/), Daichi Mizumaki and Kohe Suzuki
   - Blog of introductions by Austin: 
      - https://blog.inf.ed.ac.uk/atate/2024/06/10/oar-converter/
      - http://blog.inf.ed.ac.uk/atate/2015/10/24/opensim-oar-convert-to-unity-scene-with-windows-interface/
