@@ -9,7 +9,7 @@
 - Please see also [OARConvWin (star-dust.jp wiki)](https://polaris.star-dust.jp/pukiwiki/?OARConvWin) for more details.  
 ## Version
 #### v1.8.x
-- **v1.8.6** Latest Version (1/March/2026)
+- **v1.8.6** : latest version (2026/3/1)
   - [OARConvWin-1.8.6.zip](https://github.com/MTSGJ/oarconv/releases/download/v1.8.6/OARConvWin-1.8.6.zip)
   - change default settings for OARConvWin
   - support URP of Unity
