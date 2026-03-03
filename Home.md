@@ -50,8 +50,8 @@
 - http://blackjack.nsl.tuis.ac.jp/unity/TUIS_HW/  with Halloween Unity Chan
 - http://blackjack.nsl.tuis.ac.jp/unity/TUIS_SD/ with SD Unity Chan
 - http://blackjack.nsl.tuis.ac.jp/unity/TUIS_TWIN/ with Unity Chan and SD Unity Chan
-- http://blackjack.nsl.tuis.ac.jp/unity/Marineville/ with ILTan (Data from [Austin Tate](http://www.aiai.ed.ac.uk/~bat/) )
-- http://blackjack.nsl.tuis.ac.jp/unity/OpenVCE/ with Naka-Chan (Data from [Austin Tate](http://www.aiai.ed.ac.uk/~bat/) )
+- http://blackjack.nsl.tuis.ac.jp/unity/Marineville/ with ILTan (SIM Data from [Austin Tate](http://www.aiai.ed.ac.uk/~bat/) )
+- http://blackjack.nsl.tuis.ac.jp/unity/OpenVCE/ with Naka-Chan (SIM Data from [Austin Tate](http://www.aiai.ed.ac.uk/~bat/) )
 #### Youtube
 - https://youtu.be/FnvDopaEv08 (v1.7.x with Joints)
 - https://youtu.be/AOnfXmVD5uM (v1.6.0 for UE)
