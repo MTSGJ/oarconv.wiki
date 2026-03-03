@@ -12,7 +12,7 @@
 - **v1.8.6** : latest version (2026/3/1)
   - [OARConvWin-1.8.6.zip](https://github.com/MTSGJ/oarconv/releases/download/v1.8.6/OARConvWin-1.8.6.zip)
   - change default settings for OARConvWin
-  - support URP of Unity
+  - separate data for BRP and URP of Unity
   - fix a bug for SetLocationByParameter of Unity
 - v1.8.5
   - support Unity6.3 and UE5.7
