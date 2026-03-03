@@ -1,7 +1,7 @@
 # OARConvWin
 ## Overview
 - [OARConverter](https://polaris.star-dust.jp/pukiwiki/?OARConverter) with Windows UI
-- This software was developed by [Fumi Iseki](https://polaris.star-dust.jp/pukiwiki/?Fumi.Hax), [Austin Tate](http://www.aiai.ed.ac.uk/~bat/]), Daichi Mizumaki and Kohe Suzuki
+- This software was developed by [Fumi Iseki](https://polaris.star-dust.jp/pukiwiki/?Fumi.Hax), [Austin Tate](https://en.wikipedia.org/wiki/Austin_Tate), Daichi Mizumaki and Kohe Suzuki
   - Blog of introductions by Austin: 
      - https://blog.inf.ed.ac.uk/atate/2024/06/10/oar-converter/
      - http://blog.inf.ed.ac.uk/atate/2015/10/24/opensim-oar-convert-to-unity-scene-with-windows-interface/
@@ -73,7 +73,6 @@
   - zlib: https://www.zlib.net/
   - libjpeg: https://www.ijg.org/files
   - OpenJpeg: https://github.com/uclouvain/openjpeg/releases/
-  - tar32/64: https://www.madobe.net/archiver/lib/tar32.html#download
   - libpng: http://www.libpng.org/pub/png/libpng.html 
 - **Binary Code**: 
   - [OARConvWin-1.8.6.zip](https://github.com/MTSGJ/oarconv/releases/download/v1.8.6/OARConvWin-1.8.6.zip)
@@ -92,7 +91,6 @@
 - This software uses the source code of OpenMetaverse in part. see also  https://github.com/openmetaversefoundation
 - This software uses OpenJpeg command and library. see also http://www.openjpeg.org/
 - This software uses zlib library. see also http://www.zlib.net/
-- This software uses tar64.dll. see also https://www.madobe.net/archiver/lib/tar32.html
 - This software uses libpng. see also https://daeudaeu.com/libpng/
 - Thank you very much for all contributors!!
 
