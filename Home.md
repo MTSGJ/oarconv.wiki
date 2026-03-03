@@ -53,7 +53,7 @@
 - http://blackjack.nsl.tuis.ac.jp/unity/Marineville/ with ILTan (SIM Data from [Austin Tate](http://www.aiai.ed.ac.uk/~bat/) )
 - http://blackjack.nsl.tuis.ac.jp/unity/OpenVCE/ with Naka-Chan (SIM Data from [Austin Tate](http://www.aiai.ed.ac.uk/~bat/) )
 #### Youtube
-- https://youtu.be/FnvDopaEv08 (v1.7.x with Joints)
+- https://youtu.be/FnvDopaEv08 (v1.7.12 with Joints)
 - https://youtu.be/AOnfXmVD5uM (v1.6.0 for UE)
 - https://youtu.be/LUhqNJHLCuM (v1.2.0)
 - https://youtu.be/eOd5Vsb85q4 (v1.0.0)
